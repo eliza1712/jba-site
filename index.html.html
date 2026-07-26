@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JBA Serviços</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+    <style>
+        body{
+            font-family: Arial;
+        }
+
+        .bg-azul {
+            background: #2f5d95;
+            color: white;
+        }
+
+        .bg-laranja {
+            background: #f47c2c;
+            color: white;
+        }
+
+        .section {
+            padding: 80px 0;
+        }
+
+        .carousel-item img{
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+
+        .btn-whats {
+            background-color: #f47c2c;
+            color: white;
+            font-weight: bold;
+            padding: 12px 25px;
+            border-radius: 8px;
+        }
+
+        .btn-whats:hover {
+            background: #f47c2c;
+        }
+
+        .card-servico {
+    border: none;
+    transition: .3s;
+}
+
+.card-servico:hover {
+    transform: scale(1.05);
+    box-shadow: #f47c2c;
+}
+
+        .whats-fixo {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #f47c2c;
+            color: white;
+            padding: 25px;
+            border-radius: 50%;
+            font-size: 20px;
+            text-decoration: none;
+        }
+
+        .clientes {
+            background: linear-gradient(135deg, #2f5d95, #1e3f66);
+            color: white;
+        }
+
+        .titulo-clientes {
+            font-weight: bold;
+        }
+
+        .card-cliente {
+            background: white;
+            color: #333;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0, 15);
+            transition: 0.3s;
+        }
+
+        .card-cliente:hover {
+            transform: translateY(-10px);
+        }
+
+        .card-cliente p {
+            font-size: 15px;
+            margin: 15px 0;
+        }
+
+        .card-cliente h6 {
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .estrelas {
+            font-size: 18px;
+        }
+
+        .frase-jba {
+            font-weight: bold;
+        }
+
+        .rodape {
+            background: #1e3f66;
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .rodape h4 {
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .rodape p {
+            margin: 5px 0;
+        }
+
+        .estrelas {
+            font-size: 18px;
+            margin-top: 10px;
+        }
+
+        .rodape hr {
+            margin: 20px auto;
+            width: 60%;
+            border: 1px solid rgba(225, 225, 225, 0. 2);
+        }
+
+        .direitos {
+            font-size: 14px;
+            opacity: 0.8;
+        }
+
+        .btn-insta {
+            background: #e4405f;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        .btn-insta:hover {
+            background: #c72e4c;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-azul shadow">
+    <div class="container">
+
+        <a class="navbar-brand text-white fw-bold" href="#">
+            🔧 JBA Serviços
+        </a>
+
+        <button class="navbar-toggler bg-light" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="menu">
+
+            <ul class="navbar-nav">
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#">Início</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#servicos">Serviços</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#clientes">Clientes</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#contato">Contato</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+</nav>
+
+    <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="imagens/banner1.jpeg" class="d-block w-100" alt="Banner 1">
+    </div>
+    <div class="carousel-item">
+      <img src="imagens/banner3.png" class="d-block w-100" alt="Banner 3">
+    </div>
+    <div class="carousel-item">
+      <img src="imagens/banner2.jpeg" class="d-block w-100" alt="Banner 2">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+    <section class="bg-azul text-center section">
+        <div class="container">
+            <h1 class="mb-3">
+                Manutenção, Montagem e Instalações.
+            ⭐⭐⭐⭐⭐
+            </h1>
+            <p class="mb-4">Soluções rápidas, seguras e com qualidade profissional.</p>
+
+            <a href="https://wa.me/5511947699221" target="_blank" class="btn-whats">
+                Solicitar Orçamento
+            </a>
+        </div>
+    </section>
+
+    <section id="servicos" class="section text-center">
+        <div class="container">
+            <h2 class="mb-4">Nossos Serviços</h2>
+
+            <div class="row g-4">
+
+
+
+                <div class="col-md-4">
+    <div class="card card-servico shadow">
+        <img src="https://i.pinimg.com/originals/02/bf/26/02bf26c48182d763b5272c13443f35db.jpg" class="card-img-top">
+        <div class="card-body">
+            <h5>Instalações Elétricas</h5>
+
+            <ul style="list-style: none; padding-left: 0;">
+                <li>✔️ Chuveiros</li>
+                <li>✔️ Tomadas</li>
+                <li>✔️ Luminárias</li>
+                <li>✔️ Ventilador</li>
+
+            </ul>
+                             <a href="https://wa.me/5511947699221" target="_blank" class=" btn-whats">
+                Solicitar Orçamento
+            </a>
+
+        </div>
+    </div>
+</div>
+
+
+
+                <div class="col-md-4">
+                    <div class="card card-servico shadow">
+                        <img src="https://img.magnific.com/vetores-premium/ilustracao-de-desenho-animado-de-carpinteiro-desenhado-a-mao_23-2151046688.jpg?semt=ais_hybrid&w=740&q=80" class="card-img-top">
+                        <div class="card-body">
+                            <h5>Montagem de Movéis e Reparos</h5>
+                            <ul style="list-style: none; padding-left: 0;">
+                                <li>✔️ Guarda-Roupa</li>
+                                <li>✔️ Painéis</li>
+                                <li>✔️ Comõdas</li>
+                                <li>✔️ Cozinhas convencionais e moduladas</li>              
+                            </ul>
+
+                            <a href="https://wa.me/5511947699221" target="_blank" class="btn-whats">
+                Solicitar Orçamento
+            </a>
+                        </div>
+                    </div>
+                </div>
+
+        
+
+                <div class="col-md-4">
+                     <div class="card card-servico shadow">
+                        <img src="https://img.magnific.com/vetores-premium/conjunto-de-icones-de-ferramentas-e-acessorios-de-encanamento_1295366-171534.jpg?semt=ais_hybrid&w=740&q=80" class="card-img-top">
+                        <div class="card-body">
+                            <h5>Serviços Hidráulicos</h5>
+                            <ul style="list-style: none; padding-left: 0;">
+                                <li>✔️ Torneiras</li>
+                                <li>✔️ Vazamentos</li>
+                                <li>✔️ Descargas</li>
+                                <li>✔️ Registros</li>
+
+                            </ul>
+
+                              <a href="https://wa.me/5511947699221" target="_blank" class="btn-whats">
+                Solicitar Orçamento
+            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="clientes" class="clientes section text-center">
+        <div class="container">
+            <h2 class="titulo-clientes mb-5">O que nossos clientes dizem</h2>
+
+            <div class="row g-4">
+
+
+                <div class="col-md-4">
+                    <div class="card-cliente">
+                        <div class="estrelas">⭐⭐⭐⭐⭐</div>
+                        <p>"Serviço excelente! Muito profissional e organizado. Recomendo demais".</p>
+                        <h6>Carlos Almeida</h6>
+                    </div>
+                </div>
+
+
+                 <div class="col-md-4">
+                    <div class="card-cliente">
+                        <div class="estrelas">⭐⭐⭐⭐⭐</div>
+                        <p>"Atendimento rápido, resolveu tudo no mesmo dia. Trabalho impecável!".</p>
+                        <h6>Juliana Ferreira</h6>
+                    </div>
+                </div>
+
+
+                 <div class="col-md-4">
+                    <div class="card-cliente">
+                        <div class="estrelas">⭐⭐⭐⭐⭐</div>
+                        <p>"Profissional educado, preço justo e serviço de qualidade. Muito satisfeito".</p>
+                        <h6>Carlos Almeida</h6>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="mt-5">
+                <img src="imagens/banner1.jpeg" width="120" class="mb-3">
+                <h4 class="frase-jba">JBA Manutenção, Montagem e Instalação</h4>
+                <p>Qualidade, Confiança e Compromisso com Você</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="section text-center">
+        <div class="container">
+            <h3>Precisa de ajuda?</h3>
+            <a href="https://wa.me/5511947699221" target="_blank"  class="btn-whats mt-3">
+            Falar no Whatsapp
+        </a>
+
+
+        </div>
+
+    </section>
+
+    <a href="https://wa.me/5511947699221" target="_blank" class="whats-fixo">
+        📲
+    </a>
+
+
+
+
+    <footer class="rodape">
+        <div class="container">
+            <h4>JBA Serviços</h4>
+            <a href="https://www.instagram.com/jba.servicos/" target="_blank" class="insta-link">
+            📸instagram
+        </a> 
+            <p>📍 Atendemos todas as regiões de São Paulo</p>
+            <p>📞 119 4769-9221</p>
+            <p class="estrelas">⭐⭐⭐⭐⭐</p>
+
+            <hr>
+
+            <p class="direitos">© 2026 JBA Serviços - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+</body>
+</html>
